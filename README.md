@@ -17,9 +17,12 @@ A Tesla-Menu overlay for Nintendo Switch (Atmosphere CFW) that provides reboot a
 
 ## Installation
 
-1. Download the latest `quickpower.ovl` from the [Releases](https://github.com/Im-0xC7/quickpower/releases) page
-2. Copy `quickpower.ovl` to `sd:/switch/.overlays/` on your Switch's SD card
+1. Download the latest `0_quickpower.ovl` from the [Releases](https://github.com/Im-0xC7/quickpower/releases) page
+2. Copy `0_quickpower.ovl` to `sd:/switch/.overlays/` on your Switch's SD card
 3. Reboot your console (or reload Tesla-Menu)
+
+> [!NOTE]
+> The `0_` prefix ensures this overlay appears at the top of the Tesla-Menu list, making it quickly accessible when you need to reboot or shut down.
 
 ## Usage
 
