@@ -1,3 +1,4 @@
+#define STBTT_assert(x) ((void)0)
 #define TESLA_INIT_IMPL
 #include <tesla.hpp>
 
