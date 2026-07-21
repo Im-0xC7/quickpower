@@ -44,7 +44,7 @@ cd quickpower
 make
 ```
 
-The output `quickpower.ovl` will be produced in the project root.
+The output `0_quickpower.ovl` will be produced in the project root.
 
 ## License
 
